@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 - 美团橙 -->
+    <color name="colorPrimary">#FF6B00</color>
+    <color name="colorPrimaryDark">#E55A00</color>
+    <color name="colorAccent">#00B4FF</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- 背景色 -->
+    <color name="background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    
+    <!-- 状态颜色 -->
+    <color name="status_success">#4CAF50</color>
+    <color name="status_warning">#FF9800</color>
+    <color name="status_error">#F44336</color>
+    <color name="status_info">#2196F3</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="btn_primary">#FF6B00</color>
+    <color name="btn_primary_pressed">#E55A00</color>
+    <color name="btn_secondary">#F0F0F0</color>
+</resources>

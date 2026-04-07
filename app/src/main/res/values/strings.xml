@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">美团骑手助手</string>
+    <string name="app_description">安全合规的订单提醒工具</string>
+    
+    <!-- 辅助功能 -->
+    <string name="accessibility_service_description">用于检测美团众包新订单，仅读取界面信息，不会进行任何自动操作</string>
+    
+    <!-- 通知 -->
+    <string name="channel_order_reminder">订单提醒</string>
+    <string name="channel_order_description">新订单到达提醒</string>
+    <string name="channel_service_status">服务状态</string>
+    <string name="channel_service_description">后台服务运行状态</string>
+    
+    <!-- 通知标题 -->
+    <string name="notification_new_order">新订单到达！</string>
+    <string name="notification_service_running">订单检测服务运行中</string>
+    
+    <!-- 主界面 -->
+    <string name="title_dashboard">状态</string>
+    <string name="title_settings">设置</string>
+    
+    <!-- 按钮 -->
+    <string name="btn_enable_service">开启订单检测</string>
+    <string name="btn_open_meituan">打开美团众包</string>
+    <string name="btn_test_notification">测试提醒</string>
+    
+    <!-- 状态 -->
+    <string name="status_service_enabled">服务已开启</string>
+    <string name="status_service_disabled">服务未开启</string>
+    <string name="status_waiting">等待开启辅助功能...</string>
+    
+    <!-- 功能说明 -->
+    <string name="feature_intro">功能介绍</string>
+    <string name="feature_order_reminder">新订单提醒通知</string>
+    <string name="feature_data_stats">接单数据统计</string>
+    <string name="feature_route_hint">路线优化建议</string>
+    <string name="feature_efficiency">效率分析报告</string>
+    
+    <!-- 安全承诺 -->
+    <string name="security_commitment">安全承诺</string>
+    <string name="security_no_root">无需Root权限</string>
+    <string name="security_no_auto_click">无自动点击操作</string>
+    <string name="security_local_storage">数据本地加密存储</string>
+    <string name="security_user_control">用户完全控制</string>
+    
+    <!-- 设置项 -->
+    <string name="settings_notifications">通知设置</string>
+    <string name="settings_vibration">震动提醒</string>
+    <string name="settings_sound">声音提醒</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_version">版本</string>
+</resources>
